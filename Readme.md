@@ -102,5 +102,3 @@ See the `.env.example` file for required variables.
 ## 👨‍💻 Author
 
 Developed by **Benard Machuka**
-
-````
